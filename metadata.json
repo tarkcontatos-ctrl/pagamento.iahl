@@ -1,0 +1,7 @@
+{
+  "name": "BluePay Checkout",
+  "description": "Uma experiência de pagamento moderna, segura e minimalista em tons de azul e branco, equipada com um assistente inteligente Gemini para suporte em tempo real.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
